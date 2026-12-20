@@ -1,0 +1,142 @@
+
+.navbar {
+  width: 100%;
+  background: var(--white);
+  padding: 14px 6%;
+  border-bottom: 1px solid #eeeeee;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+}
+
+.logo {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  min-width: 0;
+}
+
+.logo-main {
+  font-family: 'Playfair Display', serif;
+  color: var(--primary);
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  line-height: 1.2;
+}
+
+.logo-sub {
+  font-size: 9px;
+  color: var(--dark);
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.nav-links a {
+  color: var(--dark);
+  font-size: 16px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: var(--primary);
+}
+
+.nav-button {
+  background: var(--primary);
+  color: white;
+  padding: 12px 22px;
+  border-radius: 4px;
+  font-size: 14px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: 0.3s;
+}
+
+.nav-button:hover {
+  background: #57131e;
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 27px;
+  color: var(--primary);
+  cursor: pointer;
+  padding: 6px;
+  line-height: 1;
+}
+
+/* TABLET AND MOBILE NAVBAR */
+
+@media (max-width: 900px) {
+  .navbar {
+    padding: 14px 5%;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: calc(100% + 14px);
+    left: -5.55vw;
+    width: 100vw;
+    background: white;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 12px 6%;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.10);
+    border-top: 1px solid #eeeeee;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links a {
+    padding: 14px 5px;
+    border-bottom: 1px solid #f1e9e6;
+  }
+
+  .nav-links a:last-child {
+    border-bottom: none;
+  }
+
+  .nav-button {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+  .logo-main {
+    font-size: 25px;
+  }
+
+  .logo-sub {
+    font-size: 8px;
+    letter-spacing: 0.6px;
+  }
+}
